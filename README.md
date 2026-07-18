@@ -1,29 +1,59 @@
-# AI Resume Analyzer
+# 📄 AI Resume Analyzer
 
-A Streamlit application to analyze resumes using AI and provide structured feedback.
+An AI-powered Resume Analyzer built using **Python, Streamlit, and Gemini AI**.
 
-## Getting Started
+## 🚀 Features
 
-1. Install dependencies:
-   ```powershell
-   pip install -r requirements.txt
-   ```
-   or:
-   ```powershell
-   pip install .
-   ```
+- 📂 Upload Resume (PDF)
+- 📄 Extract Resume Text
+- 🤖 AI Resume Analysis
+- 📊 ATS Compatibility Score
+- 💡 Skill Suggestions
+- 📝 Resume Improvement Recommendations
 
-2. Create a `.env` file in the project root with:
-   ```text
-   OPENAI_API_KEY=your_api_key_here
-   ```
+## 🛠️ Tech Stack
 
-3. Run the app:
-   ```powershell
-   streamlit run src/app.py
-   ```
+- Python
+- Streamlit
+- Google Gemini API
+- pdfplumber
+- python-dotenv
 
-4. Run tests:
-   ```powershell
-   pytest
-   ```
+## 📁 Project Structure
+
+```
+AI-Resume-Analyzer
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── utils
+│   ├── analyzer.py
+│   └── pdf_reader.py
+└── assets
+```
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/dhrii25/ai-resume-analyzer.git
+
+cd ai-resume-analyzer
+
+pip install -r requirements.txt
+
+streamlit run app.py
+```
+
+## 📌 Future Improvements
+
+- Resume vs Job Description Matching
+- Download PDF Report
+- Skill Gap Analysis
+- Resume Templates
+- Multi-language Support
+
+## 👩‍💻 Author
+
+**Dhrithi Karkera**
